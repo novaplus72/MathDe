@@ -1,0 +1,6 @@
+{
+  "name": "Sıfırdan Mat",
+  "description": "Sıfırdan başlayanlar için internetsiz, üyeliksiz, görsel anlatımlı ve sabırlı Türkçe matematik öğrenme uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

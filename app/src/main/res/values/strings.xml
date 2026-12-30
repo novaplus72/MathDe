@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Sıfırdan Mat</string>
+    <string name="app_tagline">Adım Adım, Sabırla, Kendi Hızında</string>
+    <string name="nav_home">Ana Ekran</string>
+    <string name="nav_roadmap">Yol Haritası</string>
+    <string name="nav_practice">Pratik</string>
+    <string name="nav_progress">Gelişim</string>
+    <string name="reminder_channel_name">Günlük Çalışma Hatırlatıcısı</string>
+    <string name="reminder_channel_desc">Günlük matematik çalışma alışkanlığın için nazik hatırlatmalar</string>
+    <string name="reminder_title">Bugünkü kısa molan hazır</string>
+    <string name="reminder_body">Birkaç kolay soruyla zihnini ısıtalım. Kaldığın yerden devam etmek çok kolay.</string>
+    <string name="independent_notice">Sıfırdan Mat tamamen internetsiz ve üyeliksiz çalışan bağımsız bir eğitim uygulamasıdır. Tüm ilerlemen yalnızca cihazında saklanır.</string>
+</resources>
